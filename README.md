@@ -1,9 +1,12 @@
-# # MCDR Enterprise GRC Command Center
+# MCDR Enterprise GRC Command Center
 
 ![ISO 27001:2022](https://img.shields.io/badge/ISO%2FIEC-27001%3A2022-2b4fd8)
 ![Scope](https://img.shields.io/badge/Scope-100%25%20On--Premises-17805a)
 ![Compliance](https://img.shields.io/badge/Frameworks-PDPL%20151%2F2020%20%7C%20Law%20175%2F2018%20%7C%20FRA%20227%2F2025-c2620e)
 ![Status](https://img.shields.io/badge/Report%20Date-16%20Dec%202026-101c3d)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel&logoColor=white)](https://YOUR-VERCEL-LINK.vercel.app)
+
+> **Live Dashboard:** **[Launch MCDR GRC Command Center on Vercel](https://mcdrgrc.vercel.app/)**
 
 An integrated **Governance, Risk, and Compliance (GRC)** platform and analytical study designed for **Misr for Central Clearing, Depository and Registry (MCDR)** — Egypt’s central securities depository.
 
@@ -32,30 +35,30 @@ Instead of disconnected spreadsheets, this project unifies **Enterprise Risk Man
 
 In alignment with financial data sovereignty requirements, MCDR’s clearing, settlement, and central depository systems are modeled as **100% On-Premises**. Four Annex A controls are formally excluded with documented justification:
 
-* **`A.5.23` (Information security for use of cloud services):** No cloud assets or cloud hosting exist within the ISMS scope.
-* **`A.6.7` (Remote working):** Access to the core clearing and settlement environment is strictly on-site from the isolated internal network.
-* **`A.7.9` (Security of assets off-premises):** Scope is restricted to data centre servers, DR site, and fixed workstations (media transport is covered under `A.7.10`).
-* **`A.8.30` (Outsourced development):** Core application development and maintenance are performed in-house.
+- **`A.5.23` (Information security for use of cloud services):** No cloud assets or cloud hosting exist within the ISMS scope.
+- **`A.6.7` (Remote working):** Access to the core clearing and settlement environment is strictly on-site from the isolated internal network.
+- **`A.7.9` (Security of assets off-premises):** Scope is restricted to data centre servers, DR site, and fixed workstations (media transport is covered under `A.7.10`).
+- **`A.8.30` (Outsourced development):** Core application development and maintenance are performed in-house.
 
 ---
 
 ## Key Features & Platform Capabilities
 
 1. **Executive Overview & 5×5 Risk Heat Map:**
-   * 30-second board-level compliance readout covering all 93 Annex A controls, theme breakdowns, and priority gaps.
-   * Animated 5×5 Risk Heat Map showing movement across **Inherent**, **Residual**, and **Target** stages, with full Cause-Event-Consequence modals and Impact-5 watchlist flags.
+   - 30-second board-level compliance readout covering all 93 Annex A controls, theme breakdowns, and priority gaps.
+   - Animated 5×5 Risk Heat Map showing movement across **Inherent**, **Residual**, and **Target** stages, with full Cause-Event-Consequence modals and Impact-5 watchlist flags.
 2. **Interactive What-If Compliance Simulator:**
-   * Allows `Admin` users to cycle control implementation statuses in real time and observe immediate compliance recalculations across themes and KPIs without altering verified baseline figures.
+   - Allows `Admin` users to cycle control implementation statuses in real time and observe immediate compliance recalculations across themes and KPIs without altering verified baseline figures.
 3. **Financial Risk Quantification (ALE & ROSI Calculator):**
-   * Translates technical and regulatory risks into board-level financial metrics (SLE, ARO, ALE, Control Cost, Net Benefit, and ROSI in EGP Millions).
+   - Translates technical and regulatory risks into board-level financial metrics (SLE, ARO, ALE, Control Cost, Net Benefit, and ROSI in EGP Millions).
 4. **Egyptian Multi-Framework Crosswalk:**
-   * Maps ISO/IEC 27001:2022 controls directly to **Egyptian PDPL (Law 151/2020 & Decree 816/2025)**, **Anti-Cybercrime Law (Law 175/2018)**, and **FRA Cybersecurity Decisions (139/2023 & 227/2025)**.
+   - Maps ISO/IEC 27001:2022 controls directly to **Egyptian PDPL (Law 151/2020 & Decree 816/2025)**, **Anti-Cybercrime Law (Law 175/2018)**, and **FRA Cybersecurity Decisions (139/2023 & 227/2025)**.
 5. **Evidence Vault, Demo RBAC & Audit Trail:**
-   * Links 13 realistic evidence artifacts (`EV-01` to `EV-13`) to controls and risks.
-   * Includes role switching (`Admin`, `Auditor`, `Board`), live evidence approval for `EV-03` and `EV-04` (raising verified compliance from `14.6%` to `19.1%`), and a session-level Audit Trail.
+   - Links 13 realistic evidence artifacts (`EV-01` to `EV-13`) to controls and risks.
+   - Includes role switching (`Admin`, `Auditor`, `Board`), live evidence approval for `EV-03` and `EV-04` (raising verified compliance from `14.6%` to `19.1%`), and a session-level Audit Trail.
 6. **Live Threat Intelligence (CISA KEV) & Exports:**
-   * Filters the CISA Known Exploited Vulnerabilities (KEV) catalogue to MCDR’s on-premises technology stack (Windows Server, Oracle, Cisco, VMware, Fortinet, F5, IBM MQ, RHEL/Linux), excluding cloud/SaaS products, and maps matches to `A.8.8`, `R01`, `R06`, and `R12`.
-   * Supports 1-click **CSV Export**, **Overdue Alert Previews**, and print-ready **Board PDF** output.
+   - Filters the CISA Known Exploited Vulnerabilities (KEV) catalogue to MCDR’s on-premises technology stack (Windows Server, Oracle, Cisco, VMware, Fortinet, F5, IBM MQ, RHEL/Linux), excluding cloud/SaaS products, and maps matches to `A.8.8`, `R01`, `R06`, and `R12`.
+   - Supports 1-click **CSV Export**, **Overdue Alert Previews**, and print-ready **Board PDF** output.
 
 ---
 
@@ -64,6 +67,7 @@ In alignment with financial data sovereignty requirements, MCDR’s clearing, se
 ```text
 .
 ├── 00_Start_Here_Master_Summary.md
+├── index.html
 ├── Phase0_Org_Profile/
 │   └── MCDR_Phase0_Org_Profile_1Page.pdf
 ├── Assignment1_Risk_Register/
@@ -88,40 +92,3 @@ In alignment with financial data sovereignty requirements, MCDR’s clearing, se
     ├── evidence_seed_v4.csv
     ├── MCDR_GRC_Squad4_Evidence_Vault_v0.4.pdf
     └── MCDR_GRC_Squad4_Evidence_Vault_v0.4.docx
-```
-
----
-
-## Quick Start
-
-### 1. Launch the Interactive Command Center
-No build step or server is required. Simply open the standalone dashboard in any modern browser:
-```bash
-open Assignment3_Compliance_Dashboard/MCDR_GRC_Dashboard_v4.html
-```
-*(On Windows, double-click `MCDR_GRC_Dashboard_v4.html` directly.)*
-
-* **Live Demo Tip:** Navigate to the **Evidence** tab as `Admin` or `Auditor` and click **Approve evidence** on `EV-03` and `EV-04` to watch Evidence-Verified compliance update live and log to the **Audit trail**.
-* **Offline KEV Mode:** In the **Threat intel** tab, click **Load CISA KEV** (requires internet) or upload a local `known_exploited_vulnerabilities.json` file.
-
-### 2. Run Data Integrity & Threat Intelligence Tests (Python)
-Requires Python 3.9+. From the `Squad3_Squad4_Platform_Evidence/` directory:
-
-```bash
-# Run data integrity verification across Risks, SoA, and Evidence
-python test_data_integrity.py
-
-# Run CISA KEV on-premises stack filter unit tests
-python test_threat_filter.py
-```
-
----
-
-## Project Architecture & Team Structure
-
-Developed by an 8-member team organized into 4 parallel squads:
-
-* **Squad 1 (Governance & Risk Management):** Organization Profile, 5×5 Risk Methodology, Risk Appetite, 18-Risk Register, and ALE/ROSI financial modeling.
-* **Squad 2 (ISO 27001:2022 & Local Compliance):** Full 93-control Annex A Statement of Applicability, on-premises exclusions, and Law 151/2020 (DPO) + FRA 227/2025 crosswalk.
-* **Squad 3 (Platform & Executive Dashboards):** Unified database schema (`schema_and_upsert.sql`), data ingestion (`import_data.py`), and the interactive GRC Command Center UI.
-* **Squad 4 (Threat Intelligence, Automation & Evidence):** CISA KEV filtering engine (`threat_filter.py`), Evidence Vault artifacts, QA integrity tests, and executive presentation workflow.
