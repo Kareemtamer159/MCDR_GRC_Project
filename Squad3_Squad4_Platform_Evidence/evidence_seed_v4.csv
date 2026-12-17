@@ -1,0 +1,14 @@
+﻿evidence_id,title,control_ids,risk_ids,owner,accepted,review_notes
+EV-01,Access Control Policy,A.5.15;A.5.18;A.8.2,R02;R07,CISO,false,Stays Partially (no access review record yet)
+EV-02,DPO Charter (draft),A.5.31;A.5.34,R03;R04,Head of Legal and Compliance,false,Stays Partially (no appointment/PDPC registration)
+EV-03,Backup Restore Test Report,A.8.13;A.5.30,R01;R05;R13,Head of IT Operations,false,Can move to Implemented (live demo step)
+EV-04,SIEM Alert Extract,A.8.15;A.8.16,R02;R14,SOC Manager,false,Can move to Implemented (live demo step)
+EV-05,Supplier Security Review (On-Site),A.5.19;A.5.20;A.5.22,R08,Head of Procurement,false,Stays Partially (1 contract action open)
+EV-06,Incident & Breach Response Procedure,A.5.24;A.5.26,R01;R09;R14,CISO,false,Stays Partially (tabletop not yet exercised)
+EV-07,HR Screening & NDA Sample,A.6.1;A.6.2;A.6.6,R02;R08,Head of HR,true,Evidence-verified
+EV-08,Physical Access Log & Inspection,A.7.1;A.7.2;A.7.3;A.7.8,R17,Head of Security and Facilities,true,Evidence-verified
+EV-09,Facilities Maintenance (UPS/Gen/Cable),A.7.11;A.7.12,R05;R17,Head of Security and Facilities,true,Evidence-verified
+EV-10,Baseline EDR & AV Coverage Report,A.8.7,R01,SOC Manager,true,Evidence-verified
+EV-11,Internal NTP Configuration Check,A.8.17,R14,Head of IT Operations,true,Evidence-verified
+EV-12,Web Proxy Block Log Extract,A.8.23,R07,Head of IT Operations,true,Evidence-verified
+EV-13,Asset Return Clearance (No Laptop),A.5.11,R09;R16,Head of HR,true,Evidence-verified
